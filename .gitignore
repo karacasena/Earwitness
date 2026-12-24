@@ -21,7 +21,7 @@
 /[Mm]emory[Cc]aptures/
 
 # Recordings can get excessive in size
-/[Rr]ecordings/
+# (rule removed: Recordings/ holds the original phone recordings of this project)
 
 # Uncomment this line if you wish to ignore the asset store tools plugin
 # /[Aa]ssets/AssetStoreTools*
@@ -136,3 +136,6 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Editor settings
+.vscode/
