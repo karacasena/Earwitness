@@ -18,9 +18,17 @@ If the player does not load: [download the video (2:39, 9 MB)](https://github.co
 
 You are locked in a dark house at night. A tape recorder plays the sound of one object in the house, and you must search the rooms and find that object by ear. Five correct guesses open the front door. Walk out to win. Three mistakes end the game.
 
-- **Rooms:** living room (tape, book, clock, bell, keys, telephone), kitchen (glass, pan), bathroom (rubber duck, tap), bedroom (drawer, music box).
 - **Replay value:** the five answers are picked at random from eleven objects in every game.
 - **Difficulty:** each round changes the tape sound: normal, a half-second fragment, half speed, muffled (1000 Hz low-pass filter), reversed.
+
+### Rooms
+
+| Room | Objects to guess | Room's own sound | Footsteps |
+|---|---|---|---|
+| Living room (tape recorder) | Book, clock, bell, keys, telephone | Rain, clock ticking | Wood |
+| Kitchen | Glass, pan | Fridge hum | Tile |
+| Bathroom | Rubber duck, tap | Dripping tap | Tile |
+| Bedroom | Drawer, music box | None, left quiet | Carpet |
 
 ## 2. Genre & Mood
 
