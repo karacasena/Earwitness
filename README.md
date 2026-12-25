@@ -10,7 +10,7 @@ A short first-person sound-guessing game made in Unity 2022.3.62f3.
 
 ## Gameplay video
 
-TODO: add the video to the repository and link it here.
+[Watch the gameplay video (2:39, MP4)](Video/earwitness_gameplay.mp4). If GitHub does not play it in the browser, use the download button on that page.
 
 ## How to play
 
