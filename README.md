@@ -127,6 +127,17 @@ Sound is the game mechanic: the answer can only be found by listening.
 
 **AI: Claude (script)** = made by `Tools/generate_sounds.py`, see section 8 for the tool and the prompt.
 
+### How I recorded my own sounds
+
+| Sound in the game | What I really recorded | Original file |
+|---|---|---|
+| Keys | Shaking my house keys | `Recordings/anahtar.m4a` |
+| Glass | Hitting a plate with my charm bracelet | `Recordings/zil_bardak.m4a` |
+| Book pages | Turning the pages of a notebook | `Recordings/kitap.m4a` |
+| Clock ticking | The timer of my oven while it was running | `Recordings/saat.m4a` |
+| Bell | The oven timer knob snapping back when the time was up | `Recordings/zil_ring_turuncu.m4a` |
+| Rubber duck | A toy duck | `Recordings/ordek_oyuncak.m4a` |
+
 ## 8. Credits & Licences
 
 - **AI use:** The C# scripts, the scene builder and the sound synthesis script were written with Claude (Anthropic) in Claude Code.
