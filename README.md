@@ -10,19 +10,9 @@ A short first-person sound-guessing game made in Unity 2022.3.62f3.
 
 ## Gameplay video
 
-
-Uploading earwitness_gameplay.mp4…
-
-
-
 https://github.com/user-attachments/assets/b9552341-db80-4a8b-8da4-5b3587166bca
 
-
-[![Gameplay video: click to download](Video/thumbnail.jpg)](https://github.com/karacasena/Earwitness/raw/main/Video/earwitness_gameplay.mp4)
-
-**▶ [Download the gameplay video (2:39, 9 MB)](https://github.com/karacasena/Earwitness/raw/main/Video/earwitness_gameplay.mp4)** | [1080p version (21 MB)](https://github.com/karacasena/Earwitness/raw/main/Video/earwitness_gameplay_1080p.mp4)
-
-GitHub does not play videos of this size on the file page, so the links download them. Both files are in the `Video/` folder.
+If the player does not load: [download the video (2:39, 9 MB)](https://github.com/karacasena/Earwitness/raw/main/Video/earwitness_gameplay.mp4) or the [1080p version (21 MB)](https://github.com/karacasena/Earwitness/raw/main/Video/earwitness_gameplay_1080p.mp4). Both files are in the `Video/` folder.
 
 ## How to play
 
