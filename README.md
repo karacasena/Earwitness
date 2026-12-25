@@ -10,7 +10,9 @@ A short first-person sound-guessing game made in Unity 2022.3.62f3.
 
 ## Gameplay video
 
-[Watch the gameplay video (2:39, MP4)](Video/earwitness_gameplay.mp4). If GitHub does not play it in the browser, use the download button on that page.
+[![Gameplay video: click to watch](Video/thumbnail.jpg)](Video/earwitness_gameplay.mp4)
+
+**▶ [Watch the gameplay video in the browser (2:39)](Video/earwitness_gameplay.mp4)** | [Download the 1080p version (21 MB)](https://github.com/karacasena/Earwitness/raw/main/Video/earwitness_gameplay_1080p.mp4)
 
 ## How to play
 
